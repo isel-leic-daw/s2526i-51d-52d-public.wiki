@@ -1,1 +1,8 @@
-Welcome to the s2526i-51d-52d-public wiki!
+# Web Application Development - Fall 2025/2026
+
+* [Weekly calendar](calendar)
+* [Evaluation](evaluation)
+* [Resources](resources)
+* [Tools](tools)
+***
+* [Summaries](summaries)
