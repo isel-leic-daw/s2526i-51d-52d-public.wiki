@@ -1,6 +1,7 @@
 **Lessons:**
 * _09-09-2024_ - [Lesson 01 - DAW intro and distinguish from IPW and LS](#lesson-01)
 * _09-09-2024_ - [Lesson 02 - DI and IoC and Spring Context](#lesson-02)
+* _12-09-2024_ - [Lesson 03 - Spring Context, Beans, Scope, Profile, JSR 330 Jakarta Inject API](#lesson-03)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -29,3 +30,29 @@
 * **Context** - In the Spring Framework, the _IoC container_ is often referred to as **context**.
 * `AnnotationConfigApplicationContext` - `getBean()`
 * Examples on `UnsatisfiedDependencyException`
+
+## <a name="lesson-03">Lesson 03 - Spring Context, Beans, Scope, Profile, JSR 330 Jakarta Inject API</a>
+
+* **Bean** - "_an object that is instantiated, assembled, and managed by a **Spring container**_".
+* Bean Scopes:
+  * _singleton_ - (Default) a single object instance for each Spring IoC container.
+  * _prototype_ - any number of object instances.
+* E.g. `context.registerBean(MovieLister::class.java, BeanDefinitionCustomizer { it.scope = SCOPE_PROTOTYPE })`
+* JSR-330 standard annotations (Dependency Injection) and Jakarta Dependency Injection API
+* `@Named` `<=>` spring `@Component`
+* Classpath scanning and managed components:
+  * `ctx.scan("pt.isel")`
+  * `ctx.refresh()`
+* Context configuration with Profiles
+* `@Profile`- associate a Bean or configuration to a Profile
+* Profiles and active profile, e.g. `ctx.environment.setActiveProfiles("viaFile")`
+```kotlin
+@Component
+@Profile("viaFile")
+class AppConfigForFile {
+    @Bean
+    @Scope(SCOPE_SINGLETON)
+    fun createDataSourceClientViaFile() = DataSourceClientViaFile()
+}
+```
+
