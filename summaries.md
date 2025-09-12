@@ -33,6 +33,9 @@
 
 ## <a name="lesson-03">Lesson 03 - Spring Context, Beans, Scope, Profile, JSR 330 Jakarta Inject API</a>
 
+* Implementation of a simple DI and IoC function `loadInstanceOf(klass: KClass<T>) : T`:
+  * No caching, no scope control no profiles management. 
+***
 * **Bean** - "_an object that is instantiated, assembled, and managed by a **Spring container**_".
 * Bean Scopes:
   * _singleton_ - (Default) a single object instance for each Spring IoC container.
