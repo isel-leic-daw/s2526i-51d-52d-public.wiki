@@ -2,6 +2,8 @@
 * _09-09-2024_ - [Lesson 01 - DAW intro and distinguish from IPW and LS](#lesson-01)
 * _09-09-2024_ - [Lesson 02 - DI and IoC and Spring Context](#lesson-02)
 * _12-09-2024_ - [Lesson 03 - Spring Context, Beans, Scope, Profile, JSR 330 Jakarta Inject API](#lesson-03)
+* _16-09-2024_ - [Lesson 04 - Lab 01 - Spring Framework Intro](#lesson-05)
+* _16-09-2024_ - [Lesson 05 - Lab 02 - Spring Controller life-cycle, Dependencies and Beans](#lesson-05)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -58,4 +60,47 @@ class AppConfigForFile {
     fun createDataSourceClientViaFile() = DataSourceClientViaFile()
 }
 ```
+
+## <a name="lesson-04">Lesson 04 - Lab 01 - Spring Framework Intro</a>
+
+* Introduction to Spring Framework
+* [Spring Initializr](https://start.spring.io/)
+* Dependency for Spring Web (**NOT** Spring Reactive Web).
+* Review Gradle Wrapper
+* Review build.gradle.kts
+* Analyze dependencies
+* [Development Environment and Practices by Pedro Felix](felix-02-development-environment-and-practices.adoc)
+***
+* Build the Spring project and run the `jar`
+* Comparing Spring **Controllers** `!=` Express **Routes**
+* Annotation `@RestController` and annotation `@GetMapping`
+* Testing with the browser and in terminal with `curl`
+* Analyzing the `Content-Type` response header and `Accept` request header
+* [Content negotiation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Content_negotiation). 
+* E.g.:
+  * Request `curl -i http://localhost:8080/hello` and the `Content-Type` is `text/plain;charset=UTF-8`
+  * Request from a browser responds with `Content-Type` now `text/html; charset=UTF-8`.
+  * QUESTION: Can you change the curl request command to has the response also
+    with the `text/html` media type?
+
+## <a name="lesson-05">Lesson 05 - Lab 02 - Spring Controller life-cycle, Dependencies and Beans</a>
+
+* _Controller life-cycle_
+* Using logging statements and multiple HTTP requests observe how many
+  `ControllerExample` instances are created?
+  * **One instance** by default. This behavior can be changed.
+* Observe the identifiers of the threads where the handler methods are called.
+  * **One instance** whose handlers (methods) are invoked by multiple threads
+* QUESTION: given the observations, what should be the restrictions to the instance state?
+***
+* `ControllerExample` `---->` `ServiceGreetings` (interface)
+* `ControllerExample` has a **dependency** of `ServiceGreetings` (interface):
+  * We need an instance of a class compatible with `ServiceGreetings` to 
+  instantiate `ControllerExample`
+* Spring has to resolve the **dependency**.
+* How Spring instantiates `ControllerExample`?
+  * ERROR: `Parameter 0 of constructor in ControllerExample required a bean of type 'ServiceGreetings' that could not be found.`
+* Class implementing `ServiceGreetings` must have the `@Component` annotation.
+* Classpath scanning and managed components - `@Component`
+
 
