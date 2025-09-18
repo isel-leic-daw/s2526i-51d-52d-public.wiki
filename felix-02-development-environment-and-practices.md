@@ -395,4 +395,4 @@ The workflow execution is composed by a *job* with the identifier `build` and th
 * Running the `check` Gradle task. If this task fails, then the  work flow also fails.
 
 By default workflow failures result in the sending of emails to all the project participants.
-The workflow results can also be seen in the GitHub web interface (e.g. [https://github.com/isel-leic-daw/s2425i-51d-51n-public/actions](https://github.com/isel-leic-daw/s2425i-51d-51n-public/actions).)
+The workflow results can also be seen in the GitHub web interface (e.g. [https://github.com/isel-leic-daw/s2526i-51d-52d-public/actions](https://github.com/isel-leic-daw/s2526i-51d-52d-public/actions).)
