@@ -69,7 +69,7 @@ class AppConfigForFile {
 * Review Gradle Wrapper
 * Review build.gradle.kts
 * Analyze dependencies
-* [Development Environment and Practices by Pedro Felix](felix-02-development-environment-and-practices.md)
+* [Development Environment and Practices by Pedro Felix](felix-02-development-environment-and-practices)
 ***
 * Build the Spring project and run the `jar`
 * Comparing Spring **Controllers** `!=` Express **Routes**
