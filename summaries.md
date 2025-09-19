@@ -128,4 +128,6 @@ class AppConfigForFile {
   *  e.g. Jetty, Tomcat, etc
 * Servlet and Filter Pipeline
 * E.g. running `ExampleServlet` and `ExampleFilter`on Tomcat or Jetty
-
+* Using an `HttpFilter` in Spring.
+* Implement the same homework of logging an approximation of the time took to
+  process a request through an `HttpFilter`
