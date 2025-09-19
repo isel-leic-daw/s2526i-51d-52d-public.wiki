@@ -107,9 +107,15 @@ class AppConfigForFile {
 
 ## <a name="lesson-06">Lesson 06 - Pipeline; Interceptor; ResponseEntity;</a>
 
-* `HandlerInterceptor` extensibility point to obtain information about the used controller and handler.
-* Register the interceptor in the config class implementing `WebMvcConfigurer` and use the `addInterceptors` method from this interface.
 * `ResponseEntity`
+* `HandlerInterceptor` extensibility point to obtain information about the used
+  controller and handler.
+* Register the interceptor in the config class implementing `WebMvcConfigurer`
+  and use the `addInterceptors` method from this interface.
+* `setAttribute` and `getAttribute` methods from `HttpServletRequest` as a way
+  of communicating information along the pipeline.
+***
+* Homework: [Interceptors](https://github.com/isel-leic-daw/s2526i-51d-52d-public/blob/main/lesson06-spring-interceptor/02-interceptors.md)
 
 ## <a name="lesson-07">Lesson 07 - Servlet API</a>
 
