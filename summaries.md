@@ -4,7 +4,8 @@
 * _12-09-2024_ - [Lesson 03 - Spring Context, Beans, Scope, Profile, JSR 330 Jakarta Inject API](#lesson-03)
 * _16-09-2024_ - [Lesson 04 - Lab 01 - Spring Framework Intro](#lesson-05)
 * _16-09-2024_ - [Lesson 05 - Lab 02 - Spring Controller life-cycle, Dependencies and Beans](#lesson-05)
-* _18-09-2024_ - [Lesson 06 - Servlet API](#lesson-06)
+* _18-09-2024_ - [Lesson 06 - Pipeline; Interceptor; ResponseEntity;](#lesson-06)
+* _22-09-2024_ - [Lesson 07 - Servlet API](#lesson-07)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -104,12 +105,14 @@ class AppConfigForFile {
 * Class implementing `ServiceGreetings` must have the `@Component` annotation.
 * Classpath scanning and managed components - `@Component`
 
-## <a name="lesson-06">Lesson 06 - Servlet API</a>
+## <a name="lesson-06">Lesson 06 - Pipeline; Interceptor; ResponseEntity;</a>
 
 * `HandlerInterceptor` extensibility point to obtain information about the used controller and handler.
 * Register the interceptor in the config class implementing `WebMvcConfigurer` and use the `addInterceptors` method from this interface.
 * `ResponseEntity`
-***
+
+## <a name="lesson-07">Lesson 07 - Servlet API</a>
+
 * HTTP servlet API: `HttpServlet` and `HttpFilter`
   * `HttpServlet`: `doGet(HttpServletRequest, HttpServletResponse)`
   * `HttpFilter`: `doFilter(HttpServletRequest, HttpServletResponse, FilterChain)`
