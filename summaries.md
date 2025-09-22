@@ -5,7 +5,7 @@
 * _16-09-2024_ - [Lesson 04 - Lab 01 - Spring Framework Intro](#lesson-05)
 * _16-09-2024_ - [Lesson 05 - Lab 02 - Spring Controller life-cycle, Dependencies and Beans](#lesson-05)
 * _18-09-2024_ - [Lesson 06 - Pipeline; Interceptor; ResponseEntity;](#lesson-06)
-* _22-09-2024_ - [Lesson 07 - Servlet API](#lesson-07)
+* _22-09-2024_ - [Lesson 07 - Servlet API; Spring Arguments Binding and MessageConverter](#lesson-07)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -117,7 +117,7 @@ class AppConfigForFile {
 ***
 * Homework: [Interceptors](https://github.com/isel-leic-daw/s2526i-51d-52d-public/blob/main/lesson06-spring-interceptor/02-interceptors.md)
 
-## <a name="lesson-07">Lesson 07 - Servlet API</a>
+## <a name="lesson-07">Lesson 07 - Servlet API; Spring Arguments Binding and MessageConverter</a>
 
 * HTTP servlet API: `HttpServlet` and `HttpFilter`
   * `HttpServlet`: `doGet(HttpServletRequest, HttpServletResponse)`
@@ -131,3 +131,17 @@ class AppConfigForFile {
 * Using an `HttpFilter` in Spring.
 * Implement the same homework of logging an approximation of the time took to
   process a request through an `HttpFilter`
+***
+* HTTP Servlet API `◄---` Spring MVC `--->` Servlet Container
+* `@PathVariable` - Binding path variables to arguments.
+* `@RequestParam` - Binding query string values to arguments (Nullable for optional).
+* `@RequestBody` - Binding HTTP request body in JSON to an argument.
+* [Bean Validation](https://beanvalidation.org) - "_Express validation rules in a standardized way using annotation-based constraints_"
+* Dependency => `spring-boot-starter-validation` => `@Valid` 
+* Built-in return value handling in Spring: String and JSON
+***
+* `WebMvcConfigurer` - configure Argument Resolvers and Message Converters
+  * `HandlerMethodArgumentResolver`
+  * `AbstractGenericHttpMessageConverter` => Processing the HTTP body (request and/or response).
+* _Filters_ -> `DispatcherServlet` -> _Interceptors_ -> Arg resolution | Return value handling -> _Handlers_
+* `HandlerMethod` - represents a Spring handler in a Controller instance.
