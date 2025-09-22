@@ -145,3 +145,11 @@ class AppConfigForFile {
   * `AbstractGenericHttpMessageConverter` => Processing the HTTP body (request and/or response).
 * _Filters_ -> `DispatcherServlet` -> _Interceptors_ -> Arg resolution | Return value handling -> _Handlers_
 * `HandlerMethod` - represents a Spring handler in a Controller instance.
+
+## <a name="lesson-08">Lesson 08 - Lab 03 - Spring Arguments Binding</a>
+
+Following item G of the Lesson 4 lab, create a class implementing
+the `HandlerMethodArgumentResolver` interface as a way of providing
+the `Accept-Language` in a strongly-typed way:
+* Use the `WebMvcConfigurer` implementation to register the `HandlerMethodArgumentResolver`.
+* Take advantage of the information provided by the HandlerMethodArgumentResolver in the greetings controller.
