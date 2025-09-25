@@ -167,6 +167,7 @@ the `Accept-Language` in a strongly-typed way:
   * **immutable**;
   * **no side-effects**;
   * has no **dependencies** on Service or Repository.
+* Design Approaches: Top-Down (UI-First) vs. Bottom-Up (DB/ER-First)
 * Testing the Controllers
 * Integration Tests
 ***
