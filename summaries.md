@@ -5,7 +5,9 @@
 * _16-09-2024_ - [Lesson 04 - Lab 01 - Spring Framework Intro](#lesson-05)
 * _16-09-2024_ - [Lesson 05 - Lab 02 - Spring Controller life-cycle, Dependencies and Beans](#lesson-05)
 * _18-09-2024_ - [Lesson 06 - Pipeline; Interceptor; ResponseEntity;](#lesson-06)
-* _22-09-2024_ - [Lesson 07 - Servlet API; Spring Arguments Binding and MessageConverter](#lesson-07)
+* _23-09-2024_ - [Lesson 07 - Servlet API; Spring Arguments Binding and MessageConverter](#lesson-07)
+* _23-09-2024_ - [Lesson 08 - Lab 03 - Spring Arguments Binding](#lesson-08)
+* _26-09-2024_ - [Lesson 09 - Organising and testing backend software; Authentication Pipeline](#lesson-09)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -153,3 +155,37 @@ the `HandlerMethodArgumentResolver` interface as a way of providing
 the `Accept-Language` in a strongly-typed way:
 * Use the `WebMvcConfigurer` implementation to register the `HandlerMethodArgumentResolver`.
 * Take advantage of the information provided by the HandlerMethodArgumentResolver in the greetings controller.
+
+## <a name="lesson-09">Lesson 09 - Organising and testing backend software; Authentication Pipeline</a>
+
+* Review - Spring Web MVC provides: 
+  * DI + Controllers/Handlers management + HTTP Server integration
+  * Mapping between HTTP protocol <-> Controller handlers 
+* Why a **Service**?
+* **Service** `-->` **Domain** `<--` **Repository**
+* Different implementations of Repository: JDBI, JPA, other.
+* **Domain model**:
+  * **immutable**;
+  * **no side-effects**;
+  * has no **dependencies** on Service or Repository.
+* Testing the Controllers
+* Integration Tests
+***
+* SignUp; Login; Authentication Tokens;</a>
+* Authentication flow:
+  1. &#128100; `-- username/password -------------->` login `-->` token
+  2. &#128100; `-- Authorization: Bearer <token> -->` _validate_; _find user_; ...
+  3. &#128100; `-- Authorization: ...` ...
+* Bearer authentication scheme
+* `TokenEncoder`:
+  * takes a token and produces a _validation information_ that can be stored in the database.
+  * the token should be hard to compute from this information, but easy to validate.
+* Configurations: TTL and maximum number of tokens per user.
+* HTTP pipeline:
+  1. **`AuthenticationInterceptor`**:
+     1. Checks if the handler requires authentication.
+     2. If so, verifies the token and retrieves the associated user.
+     3. Add an `AuthenticatedUser` object to the request attributes.
+  2. **`AuthenticatedUserArgumentResolver`**
+     1. Applied to handlers with an `AuthenticatedUser` argument.
+     2. Retrieves the `AuthenticatedUser` object from the request attributes.
