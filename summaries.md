@@ -158,9 +158,8 @@ the `Accept-Language` in a strongly-typed way:
 
 ## <a name="lesson-09">Lesson 09 - Organising and testing backend software; Authentication Pipeline</a>
 
-* Review - Spring Web MVC provides: 
-  * DI + Controllers/Handlers management + HTTP Server integration
-  * Mapping between HTTP protocol <-> Controller handlers 
+* [Project for the 2025/2026 Fall Semester](https://github.com/isel-leic-daw/s2526i-53d-51n-public/blob/main/docs/project-requirements.md)
+***
 * Why a **Service**?
 * **Service** `-->` **Domain** `<--` **Repository**
 * Different implementations of Repository: JDBI, JPA, other.
