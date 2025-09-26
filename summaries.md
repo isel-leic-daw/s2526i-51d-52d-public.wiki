@@ -156,7 +156,7 @@ the `Accept-Language` in a strongly-typed way:
 * Use the `WebMvcConfigurer` implementation to register the `HandlerMethodArgumentResolver`.
 * Take advantage of the information provided by the HandlerMethodArgumentResolver in the greetings controller.
 
-## <a name="lesson-09">Lesson 09 - Organising and testing backend software; Authentication Pipeline</a>
+## <a name="lesson-09">Lesson 09 - Organising backend software; Authentication Pipeline</a>
 
 * [Project for the 2025/2026 Fall Semester](https://github.com/isel-leic-daw/s2526i-53d-51n-public/blob/main/docs/project-requirements.md)
 ***
