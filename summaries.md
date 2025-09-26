@@ -7,7 +7,7 @@
 * _18-09-2024_ - [Lesson 06 - Pipeline; Interceptor; ResponseEntity;](#lesson-06)
 * _23-09-2024_ - [Lesson 07 - Servlet API; Spring Arguments Binding and MessageConverter](#lesson-07)
 * _23-09-2024_ - [Lesson 08 - Lab 03 - Spring Arguments Binding](#lesson-08)
-* _26-09-2024_ - [Lesson 09 - Organising and testing backend software; Authentication Pipeline](#lesson-09)
+* _26-09-2024_ - [Lesson 09 - Organising backend software; Authentication Pipeline](#lesson-09)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -168,8 +168,6 @@ the `Accept-Language` in a strongly-typed way:
   * **no side-effects**;
   * has no **dependencies** on Service or Repository.
 * Design Approaches: Top-Down (UI-First) vs. Bottom-Up (DB/ER-First)
-* Testing the Controllers
-* Integration Tests
 ***
 * SignUp; Login; Authentication Tokens;</a>
 * Authentication flow:
