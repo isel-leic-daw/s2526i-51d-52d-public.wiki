@@ -8,6 +8,8 @@
 * _23-09-2024_ - [Lesson 07 - Servlet API; Spring Arguments Binding and MessageConverter](#lesson-07)
 * _23-09-2024_ - [Lesson 08 - Lab 03 - Spring Arguments Binding](#lesson-08)
 * _26-09-2024_ - [Lesson 09 - Organising backend software; Authentication Pipeline](#lesson-09)
+* _30-09-2024_ - [Lesson 10 - RFC 7807 Problem Details; `Either`;](#lesson-10)
+* _30-09-2024_ - [Lesson 11 - Lab 04 - Assignment - part 1](#lesson-11)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -187,3 +189,17 @@ the `Accept-Language` in a strongly-typed way:
   2. **`AuthenticatedUserArgumentResolver`**
      1. Applied to handlers with an `AuthenticatedUser` argument.
      2. Retrieves the `AuthenticatedUser` object from the request attributes.
+
+## <a name="lesson-10">Lesson 10 - RFC 7807 Problem Details; `Either`;</a>
+
+* Organising Backend in multi-module project.
+* Distinguish gradle _api_ versus _implementation_ dependency.
+***
+* Distinguish between **Unit** and **Integration** tests.
+* Run **Integration tests** against a real HTTP server.
+* Use **`WebTestClient`** for a programmatic API to send HTTP requests and assert responses.
+***
+* `Either<L,R>` - Strongly typed representation of failure.
+* **Controller** should handle all types of `Failure` (i.e. `Either.Left`) returned by a **Service**.
+* [RFC 7807 - Problem Details for HTTP APIs](https://datatracker.ietf.org/doc/html/rfc7807)
+* Auxiliary sealed class `Problem` to manage `application/problem+json` responses.
