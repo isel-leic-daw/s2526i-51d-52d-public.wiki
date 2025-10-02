@@ -196,6 +196,8 @@ the `Accept-Language` in a strongly-typed way:
 * Distinguish gradle _api_ versus _implementation_ dependency.
 ***
 * Distinguish between **Unit** and **Integration** tests.
+  * Testing Web Controllers with Service mock.
+  * [MockK](https://mockk.io/) - mocking library for Kotlin.
 * Run **Integration tests** against a real HTTP server.
 * Use **`WebTestClient`** for a programmatic API to send HTTP requests and assert responses.
 ***
