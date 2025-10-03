@@ -218,7 +218,7 @@ the `Accept-Language` in a strongly-typed way:
 * Auxiliary sealed class `Problem` to manage `application/problem+json` responses.
 
 
-## <a name="lesson-12">Mapping Object-Oriented Domain to Entity-Relationship Design</a>
+## <a name="lesson-12">Lesson 12 - Mapping Object-Oriented Domain to Entity-Relationship Design; Transactions;</a>
 
 * Discussing alternative options for mapping an OO domain to an ER design, e.g. a foreign key between tables `As` and `Bs`, where `As` `---FK--->` `Bs`:
   * **Option 1:** `class A` has a property `val idOfB: Int`
@@ -232,10 +232,11 @@ the `Accept-Language` in a strongly-typed way:
     * –– Harder to implement manually, but supported out-of-the-box by frameworks like JPA, Hibernate, Entity Framework, etc.
   * **Option 4:** `class A` has a property `val b: B`
     * –– Delegates to a Repository abstraction the responsibility of fetching a list of `A` from a `B` object
-* Use case for Agenda web app (~ e.g. Doodle, rallly.co, etc)
-<img height="300" src="agendify-domain.svg">
-* Maintain the **domain model** with associations that have single multiplicity.
-* Managing Many-to-One relationships at the **Repository** Level.
+* Use case for **Agenda** web app (~ e.g. Doodle, rallly.co, etc)
+<img height="300" src="agenda-domain.svg">
+  * Maintain the **domain model** with associations that have single multiplicity.
+  * Managing Many-to-One relationships at the **Repository** Level.
+***
 * Manage Database **connections** and **transactions**;
 * `TransactionManager` `---new-->` `Transaction` `--uses/new-->*` `Repository`
 ```kotlin
@@ -249,8 +250,3 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
 ```
 * `TransactionManager` life-cycle managed by DI/IoC container
 * `Transaction` life-cycle **out of the scope** of the DI/IoC container (managed by a `TransactionManager`).
-* `Either<L,R>` - Strongly typed representation of failure.
-* **Controller** should handle all types of `Failure` (i.e. `Either.Left`) returned by a **Service**.
-* [RFC 7807 - Problem Details for HTTP APIs](https://datatracker.ietf.org/doc/html/rfc7807)
-* Auxiliary sealed class `Problem` to manage `application/problem+json` responses.
-* `WebTestClient`
