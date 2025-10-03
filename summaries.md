@@ -10,6 +10,7 @@
 * _26-09-2024_ - [Lesson 09 - Organising backend software; Authentication Pipeline](#lesson-09)
 * _30-09-2024_ - [Lesson 10 - RFC 7807 Problem Details; `Either`;](#lesson-10)
 * _30-09-2024_ - [Lesson 11 - Lab 04 - Assignment - part 1](#lesson-11)
+* _03-10-2024_ - [Lesson 12 - Mapping Object-Oriented Domain to Entity-Relationship Design; Transactions;](#lesson-12)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
