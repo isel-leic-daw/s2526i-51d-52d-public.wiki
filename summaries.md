@@ -234,8 +234,9 @@ the `Accept-Language` in a strongly-typed way:
     * –– Delegates to a Repository abstraction the responsibility of fetching a list of `A` from a `B` object
 * Use case for **Agenda** web app (~ e.g. Doodle, rallly.co, etc)
 <img height="300" src="agenda-domain.svg">
-  * Maintain the **domain model** with associations that have single multiplicity.
-  * Managing Many-to-One relationships at the **Repository** Level.
+
+* Maintain the **domain model** with associations that have single multiplicity.
+* Managing Many-to-One relationships at the **Repository** Level.
 ***
 * Manage Database **connections** and **transactions**;
 * `TransactionManager` `---new-->` `Transaction` `--uses/new-->*` `Repository`
