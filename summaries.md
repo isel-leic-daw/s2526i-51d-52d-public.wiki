@@ -235,7 +235,7 @@ the `Accept-Language` in a strongly-typed way:
 * Use case for **Agenda** web app (~ e.g. Doodle, rallly.co, etc)
 * Maintain the **domain model** with associations that have **single** multiplicity (option 4).
 * Managing Many-to-One relationships at the **Repository** Level.
-<img height="300" src="agenda-domain.svg">
+* <img height="300" src="agenda-domain.svg">
 ***
 * Manage Database **connections** and **transactions**;
 * `TransactionManager` `---new-->` `Transaction` `--uses/new-->*` `Repository`
