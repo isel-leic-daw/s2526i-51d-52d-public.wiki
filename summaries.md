@@ -263,8 +263,8 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
   2. a `Transaction` instantiates repositories with given `Handle`.
 * `repository-jdbi` folders:
   * `/src/sql` contains `create-schema.sql`
-  * `/tests` contains docker file `Dockerfile-db-test` to build a Docker image to run Postgres.
-  * `/tests/scripts/wait-for-postgres.sh` - checks when PostgreSQL is running and ready to accept connections.
+  * `/docker` contains docker file `Dockerfile-db-test` to build a Docker image to run Postgres.
+  * `/docker/scripts/wait-for-postgres.sh` - checks when PostgreSQL is running and ready to accept connections.
 * `Dockerfile` `<---` `Image` `<---*` `Container`:
   * **Dockerfile**: contains instructions for _building_ a Docker image.
   * **Image**: read-only _template_ used to create containers.
@@ -274,6 +274,6 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
 * Make the **Gradle test** task dependent on **Docker Compose** to manage the PostgreSQL **container lifecycle**.
 * **Docker Compose** tool for running multi-container Docker applications:
   * **Service**: Represents a single container, e.g. `db-tests`
-  * `docker-compose.yml` - configuration file.
+  * `docker compose.yml` - configuration file.
   * `docker compose up` - start the application by creating and starting all services.
-  * `docker-compose down` - stops and removes containers.
+  * `docker compose down` - stops and removes containers.
