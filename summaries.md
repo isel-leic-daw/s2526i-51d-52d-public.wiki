@@ -9,8 +9,10 @@
 * _23-09-2024_ - [Lesson 08 - Lab 03 - Spring Arguments Binding](#lesson-08)
 * _26-09-2024_ - [Lesson 09 - Organising backend software; Authentication Pipeline](#lesson-09)
 * _30-09-2024_ - [Lesson 10 - RFC 7807 Problem Details; `Either`;](#lesson-10)
-* _30-09-2024_ - [Lesson 11 - Lab 04 - Assignment - part 1](#lesson-11)
+* _30-09-2024_ - Lesson 11 - **Lab 04 - Assignment - part 1**
 * _03-10-2024_ - [Lesson 12 - Mapping Object-Oriented Domain to Entity-Relationship Design; Transactions;](#lesson-12)
+* _07-10-2024_ - [Lesson 13 - JDBI; `repository-jdbi`; Docker;](#lesson-13)
+* _07-10-2024_ - Lesson 14 - **Lab 05 - Assignment - part 1**
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -251,3 +253,27 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
 ```
 * `TransactionManager` life-cycle managed by DI/IoC container
 * `Transaction` life-cycle **out of the scope** of the DI/IoC container (managed by a `TransactionManager`).
+
+## <a name="lesson-13">Lesson 13 - JDBI; `repository-jdbi`; Docker;</a>
+
+* JDBI (Java Database Interface) - high-level library that simplifies JDBC interactions.
+* JDBI `Handle` - connection wrapper that manages database interaction and lifecycle.
+* `repository-jdbi` - `TransactionManager` on `run(block)`:
+  1. manages an `Handle` per `Transaction`;
+  2. a `Transaction` instantiates repositories with given `Handle`.
+* `repository-jdbi` folders:
+  * `/src/sql` contains `create-schema.sql`
+  * `/tests` contains docker file `Dockerfile-db-test` to build a Docker image to run Postgres.
+  * `/tests/scripts/wait-for-postgres.sh` - checks when PostgreSQL is running and ready to accept connections.
+* `Dockerfile` `<---` `Image` `<---*` `Container`:
+  * **Dockerfile**: contains instructions for _building_ a Docker image.
+  * **Image**: read-only _template_ used to create containers.
+  * **Container**: _isolated_ execution environment that packages an application and its dependencies.
+* "_The same way that **processes** are created from **executable** files, **containers** are created from container **images**._"
+***
+* Make the **Gradle test** task dependent on **Docker Compose** to manage the PostgreSQL **container lifecycle**.
+* **Docker Compose** tool for running multi-container Docker applications:
+  * **Service**: Represents a single container, e.g. `db-tests`
+  * `docker-compose.yml` - configuration file.
+  * `docker compose up` - start the application by creating and starting all services.
+  * `docker-compose down` - stops and removes containers.
