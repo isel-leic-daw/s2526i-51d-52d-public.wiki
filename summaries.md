@@ -14,6 +14,9 @@
 * _07-10-2024_ - [Lesson 13 - JDBI; `repository-jdbi`; Docker;](#lesson-13)
 * _07-10-2024_ - Lesson 14 - **Lab 05 - Assignment - part 1**
 * _09-10-2024_ - [Lesson 15 - Server-sent events](#lesson-15)
+* _15-10-2024_ - Lesson 16 - **Lab 06 - Assignment - part 1**
+* _15-10-2024_ - Lesson 17 - **Lab 07 - Assignment - part 1**
+* _16-10-2024_ - [Lesson 18 - Web Linking](#lesson-18)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -288,3 +291,12 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
 * Keep Alice ~ comment line (one starting with a `:` character)
 * Spring MVC support for the SSE specification: `SseEmitter` class.
 <img height="130" src="SseEmitter-classes.svg">
+
+## <a name="lesson-18">Lesson 18 - Web Linking</a>
+
+* Usage of links and the [Web Linking](https://www.rfc-editor.org/rfc/rfc8288.html) RFC.
+* Usage of URIs and URI templates in the representations.
+* The Internet Assigned Number Authority (IANA)
+  * The [IANA Link Relation Registry](https://www.iana.org/assignments/link-relations/link-relations.xhtml).
+  * The [IANA HTTP Status Code Registry](https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml).
+* Analysis of the [GitHub API](https://docs.github.com/en/rest)
