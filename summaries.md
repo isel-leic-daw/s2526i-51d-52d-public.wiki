@@ -300,3 +300,7 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
   * The [IANA Link Relation Registry](https://www.iana.org/assignments/link-relations/link-relations.xhtml).
   * The [IANA HTTP Status Code Registry](https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml).
 * Analysis of the [GitHub API](https://docs.github.com/en/rest)
+* Design for extensibility.
+* Do not use arrays as top-level values.
+  * When representing lists consider using directly an array or an object with an items property. 
+  * The latter case allows for adding new information about the thing being described (e.g. length, pagination), without a breaking change.
