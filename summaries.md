@@ -1,22 +1,25 @@
 **Lessons:**
-* _09-09-2024_ - [Lesson 01 - DAW intro and distinguish from IPW and LS](#lesson-01)
-* _09-09-2024_ - [Lesson 02 - DI and IoC and Spring Context](#lesson-02)
-* _12-09-2024_ - [Lesson 03 - Spring Context, Beans, Scope, Profile, JSR 330 Jakarta Inject API](#lesson-03)
-* _16-09-2024_ - [Lesson 04 - Lab 01 - Spring Framework Intro](#lesson-05)
-* _16-09-2024_ - [Lesson 05 - Lab 02 - Spring Controller life-cycle, Dependencies and Beans](#lesson-05)
-* _18-09-2024_ - [Lesson 06 - Pipeline; Interceptor; ResponseEntity;](#lesson-06)
-* _23-09-2024_ - [Lesson 07 - Servlet API; Spring Arguments Binding and MessageConverter](#lesson-07)
-* _23-09-2024_ - [Lesson 08 - Lab 03 - Spring Arguments Binding](#lesson-08)
-* _26-09-2024_ - [Lesson 09 - Organising backend software; Authentication Pipeline](#lesson-09)
-* _30-09-2024_ - [Lesson 10 - RFC 7807 Problem Details; `Either`;](#lesson-10)
-* _30-09-2024_ - Lesson 11 - **Lab 04 - Assignment - part 1**
-* _03-10-2024_ - [Lesson 12 - Mapping Object-Oriented Domain to Entity-Relationship Design; Transactions;](#lesson-12)
-* _07-10-2024_ - [Lesson 13 - JDBI; `repository-jdbi`; Docker;](#lesson-13)
-* _07-10-2024_ - Lesson 14 - **Lab 05 - Assignment - part 1**
-* _09-10-2024_ - [Lesson 15 - Server-sent events](#lesson-15)
-* _15-10-2024_ - Lesson 16 - **Lab 06 - Assignment - part 1**
-* _15-10-2024_ - Lesson 17 - **Lab 07 - Assignment - part 1**
-* _16-10-2024_ - [Lesson 18 - Web Linking](#lesson-18)
+* _09-09-2025_ - [Lesson 01 - DAW intro and distinguish from IPW and LS](#lesson-01)
+* _09-09-2025_ - [Lesson 02 - DI and IoC and Spring Context](#lesson-02)
+* _12-09-2025_ - [Lesson 03 - Spring Context, Beans, Scope, Profile, JSR 330 Jakarta Inject API](#lesson-03)
+* _16-09-2025_ - [Lesson 04 - Lab 01 - Spring Framework Intro](#lesson-05)
+* _16-09-2025_ - [Lesson 05 - Lab 02 - Spring Controller life-cycle, Dependencies and Beans](#lesson-05)
+* _18-09-2025_ - [Lesson 06 - Pipeline; Interceptor; ResponseEntity;](#lesson-06)
+* _23-09-2025_ - [Lesson 07 - Servlet API; Spring Arguments Binding and MessageConverter](#lesson-07)
+* _23-09-2025_ - [Lesson 08 - Lab 03 - Spring Arguments Binding](#lesson-08)
+* _26-09-2025_ - [Lesson 09 - Organising backend software; Authentication Pipeline](#lesson-09)
+* _30-09-2025_ - [Lesson 10 - RFC 7807 Problem Details; `Either`;](#lesson-10)
+* _30-09-2025_ - Lesson 11 - **Lab 04 - Assignment - part 1**
+* _03-10-2025_ - [Lesson 12 - Mapping Object-Oriented Domain to Entity-Relationship Design; Transactions;](#lesson-12)
+* _07-10-2025_ - [Lesson 13 - JDBI; `repository-jdbi`; Docker;](#lesson-13)
+* _07-10-2025_ - Lesson 14 - **Lab 05 - Assignment - part 1**
+* _09-10-2025_ - [Lesson 15 - Server-sent events](#lesson-15)
+* _15-10-2025_ - Lesson 16 - **Lab 06 - Assignment - part 1**
+* _15-10-2025_ - Lesson 17 - **Lab 07 - Assignment - part 1**
+* _16-10-2025_ - [Lesson 18 - Web Linking](#lesson-18)
+* _21 to 25-10-2025 - Lessons 19, 20 and 23 - Students Presentations of Assignment Part1
+* _28-10-2025_ - [Lesson 22 - Browser as JS host](#lesson-22)
+* _28-10-2025_ - [Lesson 23 - Vite - Frontend Build Tool + Lab 08](#lesson-23)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
