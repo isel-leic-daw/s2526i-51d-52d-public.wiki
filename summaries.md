@@ -304,3 +304,36 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
 * Do not use arrays as top-level values.
   * When representing lists consider using directly an array or an object with an items property. 
   * The latter case allows for adding new information about the thing being described (e.g. length, pagination), without a breaking change.
+
+## <a name="lesson-22">Lesson 22 - Browser as JS host</a>
+
+* HTML tag `script` to embed or refer to JavaScript code.
+* Without modules support:
+  - No isolation between different JS files
+  - Declarations visible in global scope
+* Demo: conflict between top-level declarations in different JS files
+* `<script type="module" ...` - causes the code to be treated as an **ES module**:
+  - The processing of the script contents is **_deferred_**
+  - That module may import other ES modules => HTTP request to that resource.
+* Comparing dependency resolution on Node _vs_ Browser--HTTP server
+
+## <a name="lesson-23">Lesson 23 - Vite - Frontend Build Tool</a>
+
+* The motivation for an application build step:
+  - transforming the **source files** into the resources provided to the browser.
+* **Bundling** may include:
+  - **reduction of the HTTP requests** needed to load the script resources.
+  - Minification - reduction of the script size.
+  - "_transpiling_" (Source-to-source compiler):
+    - translate different language on the source files, namely TypeScript.
+    - translate unsupported Browser features, e.g. Common JS.
+***
+* Vite - Modules in two categories: 
+  * Dependencies are mostly plain JavaScript that do not change often. e.g. React, Lodash, etc
+  * Source-code - non-plain JavaScript. e.g. JSX, CSS, etc
+* Modules served via standard ESM
+* Hot Module Replacement (HMR)
+* Source code module requests are made conditional, i.e. `304 Not Modified`
+* Dependency module requests are strongly cached, i.e. `Cache-Control: max-age=31536000`
+***
+* [Exercises about document loading](https://github.com/isel-leic-daw/s2526i-51d-52d-public/blob/main/lesson23-lab-08-browser-and-vite/lab-08-browser-application-loading.adoc)
