@@ -34,7 +34,7 @@
   * Spring may be used with an HTTP Server such as jetty, Tomcat, or other
 * FrontEnd (2nd half of semester):
   * React library and TypeScript programming language
-  * WebPack module bundler
+  * Vite build tool
 
 
 ## <a name="lesson-02">Lesson 02 - DI and IoC (Dependency Injection and Inversion of Control) and Spring Context</a>
@@ -334,9 +334,11 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
 * Vite - Modules in two categories: 
   * Dependencies are mostly plain JavaScript that do not change often. e.g. React, Lodash, etc
   * Source-code - non-plain JavaScript. e.g. JSX, CSS, etc
+* Vite dev server. Run with: `npx vite`
 * Modules served via standard ESM
 * Hot Module Replacement (HMR)
 * Source code module requests are made conditional, i.e. `304 Not Modified`
 * Dependency module requests are strongly cached, i.e. `Cache-Control: max-age=31536000`
+* Build command that bundles your code: `npx vite build`
 ***
 * [Exercises about document loading](https://github.com/isel-leic-daw/s2526i-51d-52d-public/blob/main/lesson23-lab-08-browser-and-vite/lab-08-browser-application-loading.adoc)
