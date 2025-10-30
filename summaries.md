@@ -20,6 +20,8 @@
 * _21 to 25-10-2025 - Lessons 19, 20 and 23 - Students Presentations of Assignment Part1
 * _28-10-2025_ - [Lesson 22 - Browser as JS host](#lesson-22)
 * _28-10-2025_ - [Lesson 23 - Vite - Frontend Build Tool + Lab 08](#lesson-23)
+* _31-10-2024_ - [Lesson 24 - TypeScript Introduction](#lesson-24)
+
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -342,3 +344,22 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
 * Build command that bundles your code: `npx vite build`
 ***
 * [Exercises about document loading](https://github.com/isel-leic-daw/s2526i-51d-52d-public/blob/main/lesson23-lab-08-browser-and-vite/lab-08-browser-application-loading.adoc)
+
+## <a name="lesson-24">Lesson 24 - TypeScript Introduction</a>
+
+* TypeScript type system.
+* Primitive types: `string`, `number`, and `boolean`.
+* Type `any`
+* Object types.
+* Optional properties - `<prop name>?:...`
+* [**Structural Type** System](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html):
+  * "_type checking focuses on the **shape** that values have._"
+* **Type alias** - a name for any type. Syntax: `type <name> = ...`
+* Unions, discriminated unions, and type narrowing.
+* Generics
+* Arrays
+* See: [TypeScript for JavaScript Programmers](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
+***
+* Exercises:
+  * Fix the TypeScript code in the following [TypeScript Playground](https://www.typescriptlang.org/play?#code/C4TwDgpgBAZglgDwLLQLxQN4BMIGcDGATnGMHAPYB2AXFAERgA2AhvhABbmM6Gzm-MooSEPbNgUXJwCu3KACNo+MZQDmELHQC+AKB0B6fVDDEAtnDIA3aMLw78VXBOYBlYMTW14yNPXYRGRnI6e0dnADlpU0VCL0QUKHQARgAmAGYAFgBWUMonKGYAIXIuCGYaWHjfd2kIPUMCwkJmEFxc-Nd3ODUAQSaWuJ9EqABtOgAJAKC6ABp6AHV+bjoAXXqjcnkAKwh8CVs22yg3aRxKCXQMHSgbqEpmUwhBlBnr28p5WMqfV91250YcDYz18V1udweT3oPUBbFmbxuHy+qUyOT+DVwUSE4DsMGklD2FEoUCw5Bc5EewHY3VUAApumBpMAQQBKTB6cFwGBQWm2cjchlMxKodB0JweVR0Nlg8G3Bx5UoAOiCdMFwEVwHIAFUwJBCABhZi4CC0lkshFQLRQALG9myuWOJUq+mURkSAC0UDS5vBuj+8o6-RAAHkYG4JcHCJFohBCLgQcMxjCgRBZlAUdk1gYjFg4AQzN1xBpJFiDjojgAlPCyC5QHQAH0wAGtulgQXNY4R+LQAKJNfi6RsYFuUNvfF6SYDiaTxu5RGJ-PEEshUEnkHqUchU2MAFWpalphGrjGZUCrmJP0otuAA7hZlIfj+qR1gr-abvgjdA6JQIMAb-wTbup2-B0LQMrvg6CqMBAyrkHSR4XuqIGED6kG3J8ZRNgA3Bavp4XKX5+MAwBgO6iFgI4qbgQR9oBk68GPkhiovmh6EKEezA4bRloWn6OhAA)
+  * [Exercise on the TypeScript type system](exercise-ts-ts)
