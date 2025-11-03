@@ -19,9 +19,10 @@
 * _16-10-2025_ - [Lesson 18 - Web Linking](#lesson-18)
 * _21 to 25-10-2025 - Lessons 19, 20 and 23 - Students Presentations of Assignment Part1
 * _28-10-2025_ - [Lesson 22 - Browser as JS host](#lesson-22)
-* _28-10-2025_ - [Lesson 23 - Vite - Frontend Build Tool + Lab 08](#lesson-23)
+* _28-10-2025_ - [Lesson 23 - Lab 08 - Vite - Frontend Build Tool](#lesson-23)
 * _31-10-2024_ - [Lesson 24 - TypeScript Introduction](#lesson-24)
-
+* _04-11-2024_ - [Lesson 25 - Lab 09 - React Intro; React and ReactDom API; JSX;](#lesson-25)
+* _04-11-2024_ - [Lesson 26 - Reconciliation; React Components;](#lesson-26)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -363,3 +364,71 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
 * Exercises:
   * Fix the TypeScript code in the following [TypeScript Playground](https://www.typescriptlang.org/play?#code/C4TwDgpgBAZglgDwLLQLxQN4BMIGcDGATnGMHAPYB2AXFAERgA2AhvhABbmM6Gzm-MooSEPbNgUXJwCu3KACNo+MZQDmELHQC+AKB0B6fVDDEAtnDIA3aMLw78VXBOYBlYMTW14yNPXYRGRnI6e0dnADlpU0VCL0QUKHQARgAmAGYAFgBWUMonKGYAIXIuCGYaWHjfd2kIPUMCwkJmEFxc-Nd3ODUAQSaWuJ9EqABtOgAJAKC6ABp6AHV+bjoAXXqjcnkAKwh8CVs22yg3aRxKCXQMHSgbqEpmUwhBlBnr28p5WMqfV91250YcDYz18V1udweT3oPUBbFmbxuHy+qUyOT+DVwUSE4DsMGklD2FEoUCw5Bc5EewHY3VUAApumBpMAQQBKTB6cFwGBQWm2cjchlMxKodB0JweVR0Nlg8G3Bx5UoAOiCdMFwEVwHIAFUwJBCABhZi4CC0lkshFQLRQALG9myuWOJUq+mURkSAC0UDS5vBuj+8o6-RAAHkYG4JcHCJFohBCLgQcMxjCgRBZlAUdk1gYjFg4AQzN1xBpJFiDjojgAlPCyC5QHQAH0wAGtulgQXNY4R+LQAKJNfi6RsYFuUNvfF6SYDiaTxu5RGJ-PEEshUEnkHqUchU2MAFWpalphGrjGZUCrmJP0otuAA7hZlIfj+qR1gr-abvgjdA6JQIMAb-wTbup2-B0LQMrvg6CqMBAyrkHSR4XuqIGED6kG3J8ZRNgA3Bavp4XKX5+MAwBgO6iFgI4qbgQR9oBk68GPkhiovmh6EKEezA4bRloWn6OhAA)
   * [Exercise on the TypeScript type system](exercise-ts-ts)
+
+## <a name="lesson-25">Lesson 24 - React Intro; React and ReactDom API; JSX;</a>
+
+* **GUI** development approaches: From **_Imperative_** to **_Declarative_**:
+  * Imperative e.g. AWT, Windows Forms, GWT, others
+  * Declarative e.g. React, Jetpack Compose, Flutter, others
+* **React approach**:
+  * **GUI** = **Tree**
+  * State is **Immutable**
+  * life-cycle: S1 `->` S2 `->` ...  `->` SN
+  * _f(model) => Tree_
+* Frontend Dev Environment:
+  * **Dev dependencies**: Vite, _Typecript_, _React_ and _React DOM_
+  * **HTTP server in Dev env**: `npx vite`
+* React and ReactDom API
+* **Virtual Tree != DOM Tree**
+* **JSX**:
+  * Syntax extension for JavaScript that lets you write HTML-like markup within JavaScript
+  * Like a _web template_ syntax WITHOUT the need of special control flow dialects like `#each`, `:each`, and others
+
+## <a name="lesson-26">Lesson 26 - Reconciliation; React Components;</a>
+
+* **Reconciliation**: _Virtual Tree_ `=>` _DOM Tree_
+  * "_React can decide exactly which components in the tree need re-rendering and skip over the ones that don’t._"
+* **Defining components** and creating elements using components.
+* **React Components** as _pure_ functions: 
+  * **Idempotent** – the same result for the same inputs
+  * No side effects
+  * **Does not mutate** non-local values:
+* **React Components**: 
+  * **Never call** component functions directly 
+  * **Don’t call** them as regular functions.
+  * Components should **only be used in JSX**.
+  * **React should call it**.
+* Passing properties JSX to React Component
+
+## <a name="lesson-26">Lesson 26 - State and React Hooks</a>
+
+* "_Components need to "remember" things_"
+* **State** `=>` "_A Component's Memory_"
+* How to manage **State** in **Functional Components**?
+  - Global State?? **AVOID** **mutable** global state  
+  - Instance Fields?? **NO** Gui components through classes definition
+  - Closures?? **NO** adequate isolation
+* **DON'T DO THIS**:
+```js
+let count = 0
+function Counter({}) {
+  return (
+    <div>
+      <button onClick={() => {count++; root.render((<Counter/>))}}>
+        +
+      </button>
+  ...
+```
+* **Hooks**: special functions ONLY available while React is rendering
+* _let you “hook into” different **React features**_.
+* You “use” React features at the top of your component, similar to how you “import” modules at the top of your file.
+* E.g. `useState`, you are telling React that you want this component to **remember something**.
+* **WITHOUT a conditional order** between several uses of `useSate()`!!!!
+* Hooks rely on a **stable call order** on every **render** of the same component.
+* `useState` gives you an array containing 2 values:
+  - The state variable with the value you stored.
+  - The state setter function .
+    * `=>` trigger React to render the component again.
+* State is **ISOLATED** and **PRIVATE** 
+* **If you render the same component twice, each copy will have completely isolated state!**
+* State is **fully private** to the component declaring it.
