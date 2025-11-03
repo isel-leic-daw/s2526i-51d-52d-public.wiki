@@ -20,9 +20,9 @@
 * _21 to 25-10-2025 - Lessons 19, 20 and 23 - Students Presentations of Assignment Part1
 * _28-10-2025_ - [Lesson 22 - Browser as JS host](#lesson-22)
 * _28-10-2025_ - [Lesson 23 - **Lab 08** - Vite - Frontend Build Tool](#lesson-23)
-* _31-10-2024_ - [Lesson 24 - TypeScript Introduction](#lesson-24)
-* _04-11-2024_ - [Lesson 25 - **Lab 09** - React Intro; React and ReactDom API; JSX;](#lesson-25)
-* _04-11-2024_ - [Lesson 26 - Reconciliation; React Components;](#lesson-26)
+* _31-10-2025_ - [Lesson 24 - TypeScript Introduction](#lesson-24)
+* _04-11-2025_ - [Lesson 25 - **Lab 09** - React Intro; React and ReactDom API; JSX;](#lesson-25)
+* _04-11-2025_ - [Lesson 26 - Reconciliation; React Components;](#lesson-26)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
