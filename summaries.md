@@ -400,7 +400,7 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
   * **React should call it**.
 * Passing properties JSX to React Component
 
-## <a name="lesson-26">Lesson 26 - State and React Hooks</a>
+## <a name="lesson-27">Lesson 27 - State and React Hooks</a>
 
 * "_Components need to "remember" things_"
 * **State** `=>` "_A Component's Memory_"
