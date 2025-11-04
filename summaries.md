@@ -394,7 +394,9 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
   * No side effects
   * **Does not mutate** non-local values:
 * **React Components**: 
-  * **Never call** component functions directly 
+  * **Never call** component functions directly:
+     * `<Item key={it} label={it}></Item>` `=>` `React.createElement(Item, { key: it, ...`
+     * NOTE: `Item` != `Item()` - `Item` is NOT being invoked.
   * **Don’t call** them as regular functions.
   * Components should **only be used in JSX**.
   * **React should call it**.
