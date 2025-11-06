@@ -23,6 +23,7 @@
 * _31-10-2025_ - [Lesson 24 - TypeScript Introduction](#lesson-24)
 * _04-11-2025_ - [Lesson 25 - **Lab 09** - React Intro; React and ReactDom API; JSX;](#lesson-25)
 * _04-11-2025_ - [Lesson 26 - Reconciliation; React Components;](#lesson-26)
+* _07-11-2025_ - [Lesson 27 - State and React Hooks; Reducer;](#lesson-27)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -402,7 +403,7 @@ interface TransactionManager { fun <R> run(block: Transaction.() -> R) : R }
   * **React should call it**.
 * Passing properties JSX to React Component
 
-## <a name="lesson-27">Lesson 27 - State and React Hooks</a>
+## <a name="lesson-27">Lesson 27 - State and React Hooks; Reducer;</a>
 
 * "_Components need to "remember" things_"
 * **State** `=>` "_A Component's Memory_"
