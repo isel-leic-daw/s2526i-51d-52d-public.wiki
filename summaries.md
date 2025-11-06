@@ -434,3 +434,8 @@ function Counter({}) {
 * State is **ISOLATED** and **PRIVATE** 
 * **If you render the same component twice, each copy will have completely isolated state!**
 * State is **fully private** to the component declaring it.
+***
+* `WeakChecker`: React component to check for security leaks, such as length, use of numbers, special characters, avoidance of common weak passwords, etc.
+* **reduce:** `function reduce(State, Action): State`
+* `const [state, dispatch]: useReducer(reduce, { <Initial State> })`
+* React Component `=>` `dispatch(<instance of Action>)`
