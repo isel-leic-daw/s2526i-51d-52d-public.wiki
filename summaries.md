@@ -443,7 +443,7 @@ function Counter({}) {
 * `const [state, dispatch]: useReducer(reduce, { <Initial State> })`
 * React Component `=>` `dispatch(<instance of Action>)`
 
-## <a name="lesson-27">Lesson 27 - Effects</a>
+## <a name="lesson-29">Lesson 29 - State; Reducer; Effects;</a>
 
 * State management reviews;
 * Custom implementation of an equivalent useReducer:
