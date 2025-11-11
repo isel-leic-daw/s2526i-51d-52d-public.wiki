@@ -24,6 +24,8 @@
 * _04-11-2025_ - [Lesson 25 - **Lab 09** - React Intro; React and ReactDom API; JSX;](#lesson-25)
 * _04-11-2025_ - [Lesson 26 - Reconciliation; React Components;](#lesson-26)
 * _07-11-2025_ - [Lesson 27 - State and React Hooks; Reducer;](#lesson-27)
+* _11-10-2025_ - Lesson 28 - **Lab 10 - React State and Reducer**
+* _11-11-2025_ - [Lesson 29 - State; Reducer; Effects](#lesson-29)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -440,3 +442,54 @@ function Counter({}) {
 * **reduce:** `function reduce(State, Action): State`
 * `const [state, dispatch]: useReducer(reduce, { <Initial State> })`
 * React Component `=>` `dispatch(<instance of Action>)`
+
+## <a name="lesson-27">Lesson 27 - Effects</a>
+
+* State management reviews;
+* Custom implementation of an equivalent useReducer:
+```
+function useReducer<T, A>(
+  reduce: (state: T, action: A) => T,
+  init: T
+): [T, (action: A) => void] {
+  const [current, updateState] = useState<T>(init);
+
+  function dispatch(action: A) {
+    const newState = reduce(current, action);
+    updateState(newState);
+  }
+
+  return [current, dispatch];
+}
+```
+***
+* REMEMBER: **React Components** as _pure_ functions: 
+  * **Idempotent** – the same result for the same inputs
+  * **Does not mutate** non-local values:
+  * **No** side effects
+* **DON'T DO THIS**: Example of a recursive loop caused by **improper use of side effects**:
+```js
+function FetchAndShow({uri}: {uri: string}) {
+    const [respBody, setRespBody] = React.useState("")
+    fetch(uri) /* DON'T DO THIS!!!! */
+        .then(resp => resp.text())
+        .then(body => setRespBody(body) /* Runs after rendering is complete */ )
+    return (...)
+}
+```
+* **Infinite recursion**: _render_ `->` `FetchAndShow()` `->` `fetch` `->` _render_
+  completion  -> `fetch` completion `->` `setRespBody` `->` _render_ `->`
+  `FetchAndShow()` `->` `fetch` `->` _render_ completion  -> `fetch` completion
+  `->` `setRespBody` `->` _render_ `->` **...**
+***
+* **Effects** - Run after render.
+* `useEffect(callback, [dependency, ...])` - **schedule an effect**
+* **effect dependencies**:
+  * array of values;
+  * if present, effect will only activate if the values in the list change.
+* `useEffect(() => { ... return Cleanup Function },  [dependency, ...])`
+* **Cleanup Function**
+  * called if a component is Unmounted.
+  * called each time before the Effect runs again.
+* Some operations, such as fetch, cannot be easily canceled: 
+  * In that case, we may choose to cancel subsequent UI updates.
