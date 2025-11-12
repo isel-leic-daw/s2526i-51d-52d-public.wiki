@@ -493,3 +493,17 @@ function FetchAndShow({uri}: {uri: string}) {
   * called each time before the Effect runs again.
 * Some operations, such as fetch, cannot be easily canceled: 
   * In that case, we may choose to cancel subsequent UI updates.
+
+## <a name="lesson-30">Lesson 30 - Context;</a>
+
+* The **_context_** concept in React.
+* React Context API:
+  - **Definition**:  
+    1. Define the type of context `T`
+    1. `const SomeContextOfT createContext<T>(): Context<T>`: creates a [context](https://react.dev/learn/passing-data-deeply-with-context) of `T` that components can provide or read.
+    1. `SomeContextOfT`: A React component that can be used in JSX to **provide** the context value to its **descendant components**.
+  - **Provider**:  
+    - Supplies a value to its **descendants** via the component, e.g. `<SomeContextOfT value={...}>` used in JSX.  
+  - **Consumers**:  
+    - Components that are **descendants** of the `Provider` and access the context value.  
+    - Use the `useContext(Context<T>): T` hook to consume the provided context value.  
