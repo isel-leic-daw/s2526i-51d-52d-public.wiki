@@ -499,11 +499,12 @@ function FetchAndShow({uri}: {uri: string}) {
 * The **_context_** concept in React.
 * React Context API:
   - **Definition**:  
-    1. Define the type of context `T`
-    1. `const SomeContextOfT createContext<T>(): Context<T>`: creates a [context](https://react.dev/learn/passing-data-deeply-with-context) of `T` that components can provide or read.
-    1. `SomeContextOfT`: A React component that can be used in JSX to **provide** the context value to its **descendant components**.
+    1. Define the type of context `T`, e.g. `Theme`
+    1. `createContext<T>(): Context<T>`: creates a [context](https://react.dev/learn/passing-data-deeply-with-context) of `T` that components can provide or read.:
+       * e.g. `const ThemeContext: Context<Theme> = createContext<Theme>("light");`
+    1. `ThemeContext`: A React component that can be used in JSX to **provide** the context value to its **descendant components**.
   - **Provider**:  
-    - Supplies a value to its **descendants** via the component, e.g. `<SomeContextOfT value={...}>` used in JSX.  
+    - Supplies a value to its **descendants** via the component, e.g. `<ThemeContext value={...}>` used in JSX.  
   - **Consumers**:  
     - Components that are **descendants** of the `Provider` and access the context value.  
     - Use the `useContext(Context<T>): T` hook to consume the provided context value.  
