@@ -26,6 +26,7 @@
 * _07-11-2025_ - [Lesson 27 - State and React Hooks; Reducer;](#lesson-27)
 * _11-10-2025_ - Lesson 28 - **Lab 10 - React State and Reducer**
 * _11-11-2025_ - [Lesson 29 - State; Reducer; Effects](#lesson-29)
+* _14-11-2025_ - [Lesson 30 - Effects; Context;](#lesson-30)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -494,7 +495,7 @@ function FetchAndShow({uri}: {uri: string}) {
 * Some operations, such as fetch, cannot be easily canceled: 
   * In that case, we may choose to cancel subsequent UI updates.
 
-## <a name="lesson-30">Lesson 30 - Context;</a>
+## <a name="lesson-30">Lesson 30 - Effects; Context;</a>
 
 * The **_context_** concept in React.
 * React Context API:
