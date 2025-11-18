@@ -27,6 +27,8 @@
 * _11-10-2025_ - Lesson 28 - **Lab 10 - React State and Reducer**
 * _11-11-2025_ - [Lesson 29 - State; Reducer; Effects](#lesson-29)
 * _14-11-2025_ - [Lesson 30 - Effects; Context;](#lesson-30)
+* _18-11-2025_ - [Lesson 31 - Scaling up with _context_ and a _reducer_](#lesson-31)
+* _18-11-2025_ - [Lesson 32 - Client-side routing](#lesson-32)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -509,3 +511,29 @@ function FetchAndShow({uri}: {uri: string}) {
   - **Consumers**:  
     - Components that are **descendants** of the `Provider` and access the context value.  
     - Use the `useContext(Context<T>): T` hook to consume the provided context value.  
+
+## <a name="lesson-31">Lesson 31 - Scaling up with _context_ and a _reducer_</a>
+ 
+* Combine [context](https://react.dev/reference/react/useContext) with a [reducer](https://react.dev/reference/react/useReducer) to extract the logic related to some state out of components.
+* Example for Authentication: `AuthContextType`, `AuthContext`, `AuthProvider`
+* State machine: `logged-out`, `logging-in`, `logged-in`, `logging-out`
+* Authentication API: `useAuthUsername()`, `useAuthError()`, `useAuthCredentials()`, `useAuthStage()`, `useAuthDispatch()`
+* Example of Authentication consumers:
+  * `WelcomePanel` - displays logged user profile
+  * `LoginForm` - updates logged user via `dispatch` of the `useAuthDispatch`
+  * `ErrorPanel` - displays authentication error messages
+
+## <a name="lesson-32">Lesson 32 - Client-side routing</a>
+
+* server-side routing `<versus>` client-side routing
+* The concept of client-side routing.
+* The browser `history` API for changing the navigation history.
+* Introduction to the React Router library.
+* Redirection between routes.
+* `Outlet` - in parent route elements to render their child route elements.
+* `Link` - [<a href>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a) wrapper to enable navigation with client-side routing.
+* `useParams()` - Returns an object of key/value-pairs of the dynamic params from the current URL.
+***
+* [The browser’s history API](https://developer.mozilla.org/en-US/docs/Web/API/History)
+* [React Router](https://reactrouter.com/start/data/installation)
+
