@@ -29,6 +29,7 @@
 * _14-11-2025_ - [Lesson 30 - Effects; Context;](#lesson-30)
 * _18-11-2025_ - [Lesson 31 - Scaling up with _context_ and a _reducer_](#lesson-31)
 * _18-11-2025_ - [Lesson 32 - Client-side routing](#lesson-32)
+* _20-11-2025_ - [Lesson 33 - CORS; Authentication; Navigation;](#lesson-33)
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -537,7 +538,7 @@ function FetchAndShow({uri}: {uri: string}) {
 * [The browser’s history API](https://developer.mozilla.org/en-US/docs/Web/API/History)
 * [React Router](https://reactrouter.com/start/data/installation)
 
-## <a name="lesson-32">Lesson 32 - CORS; Authentication; Navigation;</a>
+## <a name="lesson-33">Lesson 33 - CORS; Authentication; Navigation;</a>
 
 * **Origin**:  combination of a _scheme_ (e.g. HTTP or HTTPS), a _hostname_, and a _port_.
 * **CORS** - [cross origin resource sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
