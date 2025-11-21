@@ -538,16 +538,16 @@ function FetchAndShow({uri}: {uri: string}) {
 * [The browser’s history API](https://developer.mozilla.org/en-US/docs/Web/API/History)
 * [React Router](https://reactrouter.com/start/data/installation)
 
-## <a name="lesson-33">Lesson 33 - CORS; Authentication; Navigation;</a>
+## <a name="lesson-33">Lesson 33 - Navigation; CORS; Authentication;</a>
 
+* React Router:
+  * `Navigate` component
+  * `useNavigate()` hook
+***
 * **Origin**:  combination of a _scheme_ (e.g. HTTP or HTTPS), a _hostname_, and a _port_.
 * **CORS** - [cross origin resource sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
 * A server returning `Access-Control-Allow-Origin: *` means that the resource can be accessed by any ORIGIN.
 * Using the VITE dev server to proxy requests to the HTTP API, as a way to avoid cross-origin requests.
-***
-* React Router DOM:
-  * `Navigate` component
-  * `useNavigate()` hook
 ***
 * Using **Cookies** for storing and transporting authentication tokens.
 * Comparison between **Cookie** usage and the `Authorization` header with explicit storage.
