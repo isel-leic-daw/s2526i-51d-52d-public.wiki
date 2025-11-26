@@ -451,7 +451,7 @@ function Counter({}) {
 
 * State management reviews;
 * Custom implementation of an equivalent useReducer:
-```
+```ts
 function useReducer<T, A>(
   reduce: (state: T, action: A) => T,
   init: T
@@ -549,6 +549,22 @@ function FetchAndShow({uri}: {uri: string}) {
 * **CORS** - [cross origin resource sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
 * A server returning `Access-Control-Allow-Origin: *` means that the resource can be accessed by any ORIGIN.
 * Using the VITE dev server to proxy requests to the HTTP API, as a way to avoid cross-origin requests.
+```js
+export default defineConfig({
+  // Server configuration for the Vite development server
+  server: {
+    // Proxy configuration - redirects API requests during development
+    // This solves CORS issues by making the frontend and backend appear to be on the same origin
+    proxy: {
+      // Any request starting with '/api' will be proxied
+      '/api': {
+        target: 'http://localhost:8080',
+        changeOrigin: true,
+      },
+    },
+  },
+})
+```
 ***
 * Using **Cookies** for storing and transporting authentication tokens.
 * Comparison between **Cookie** usage and the `Authorization` header with explicit storage.
