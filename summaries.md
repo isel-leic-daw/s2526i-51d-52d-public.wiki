@@ -576,5 +576,5 @@ export default defineConfig({
 ## <a name="lesson-34">Lesson 34 - EventSource JavaScript API for SSE; Manage SSE at Backend;</a>
 
 * Agenda Web App with SSE for updated `TimeSlot` instances -  Controller and Service to manage SSE:
-<img height="300" src="http://yuml.me/diagram/plain;dir:LR/class/.svg">
+<img height="300" src="http://yuml.me/1a271126.svg">
 
