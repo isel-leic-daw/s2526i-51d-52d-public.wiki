@@ -30,6 +30,14 @@
 * _18-11-2025_ - [Lesson 31 - Scaling up with _context_ and a _reducer_](#lesson-31)
 * _18-11-2025_ - [Lesson 32 - Client-side routing](#lesson-32)
 * _20-11-2025_ - [Lesson 33 - Navigation; Frontend Access Controls; Authentication; CORS;](#lesson-33)
+* _25-11-2025_ - [Lesson 34 - JavaScript EventSource API for SSE; Manage SSE at Backend;](#lesson-34)
+* _25-11-2025_ - Lesson 35 - **Lab 11 - useFetch**
+* _27-11-2025_ - [Lesson 36 - Agenda Frontend React](#lesson-36)
+* _02-11-2025_ - Lesson 37 - **Lab 12 - Assignment - part 2**
+* _02-11-2025_ - Lesson 38 - **Lab 13 - Assignment - part 2**
+* _05-11-2025_ - [Lesson 39 - Nginx, Deployment and Load Balancing](#lesson-39)
+
+***
 
 ## <a name="lesson-01">Lesson 01 - DAW intro and distinguish from IPW and LS</a>
 
@@ -573,9 +581,27 @@ export default defineConfig({
   * The `SameSite` attribute and the protection against CSRF attacks.
   * The `secure` attribute.
 
-## <a name="lesson-34">Lesson 34 - EventSource JavaScript API for SSE; Manage SSE at Backend;</a>
+## <a name="lesson-34">Lesson 34 - JavaScript EventSource API for SSE; Manage SSE at Backend;</a>
 
+* JavaScript `EventSource` API.
+* `new EventSource(url)` and listen to events.
+* Manage `EventSource` in React `useEffect()`
+* Auto-reconnect handled by the browser with optional `Last-Event-ID` resume.
+***
 * Agenda Web App with SSE for updated `TimeSlot` instances -  Controller and Service to manage SSE:
 <a href="http://yuml.me/preview/1a271126">
   <img height="300" src="http://yuml.me/1a271126.svg">
 </a>
+
+## <a name="lesson-36">Lesson 36 - Agenda Frontend React</a>
+
+* Custom React hooks: `useFetch()`, `useEvenListener()`;
+* Manage Authentication and Context.
+
+## <a name="lesson-39">Lesson 39 - Nginx, Deployment and Load Balancing</a>
+
+* Load balancing
+* Improving performance via horizontal scaling.
+* High availability by using multiple nodes.
+* Balancing policies, such as "round-robin".
+* Retry policies.
