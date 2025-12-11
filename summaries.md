@@ -33,9 +33,11 @@
 * _25-11-2025_ - [Lesson 34 - JavaScript EventSource API for SSE; Manage SSE at Backend;](#lesson-34)
 * _25-11-2025_ - Lesson 35 - **Lab 11 - useFetch**
 * _27-11-2025_ - [Lesson 36 - Agenda Frontend React](#lesson-36)
-* _02-11-2025_ - Lesson 37 - **Lab 12 - Assignment - part 2**
-* _02-11-2025_ - Lesson 38 - **Lab 13 - Assignment - part 2**
-* _05-11-2025_ - [Lesson 39 - Nginx, Deployment and Load Balancing](#lesson-39)
+* _02-12-2025_ - Lesson 37 - **Lab 12 - Assignment - part 2**
+* _02-12-2025_ - Lesson 38 - **Lab 13 - Assignment - part 2**
+* _09-12-2025_ - Lesson 39 - **Lab 14 - Assignment - part 2**
+* _09-12-2025_ - Lesson 40 - **Lab 15 - Assignment - part 2**
+* _12-12-2025_ - [Lesson 41 - Nginx, Deployment and Load Balancing](#lesson-41)
 
 ***
 
@@ -598,7 +600,7 @@ export default defineConfig({
 * Custom React hooks: `useFetch()`, `useEvenListener()`;
 * Manage Authentication and Context.
 
-## <a name="lesson-39">Lesson 39 - Nginx, Deployment and Load Balancing</a>
+## <a name="lesson-41">Lesson 41 - Nginx, Deployment and Load Balancing</a>
 
 * Load balancing
 * Improving performance via horizontal scaling.
