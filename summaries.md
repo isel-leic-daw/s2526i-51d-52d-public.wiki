@@ -602,6 +602,7 @@ export default defineConfig({
 
 ## <a name="lesson-41">Lesson 41 - Nginx, Deployment and Load Balancing</a>
 
+* Docker each container gets a unique hostname that assigns it the possibility of being identified within the Docker network.
 * Load balancing
 * Improving performance via horizontal scaling.
 * High availability by using multiple nodes.
